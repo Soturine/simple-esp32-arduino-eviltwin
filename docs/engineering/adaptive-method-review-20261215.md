@@ -20,3 +20,7 @@ For permitted material changes inspect actual requirements, code, decisions and 
 ## Research leads (recheck at adoption)
 - https://csrc.nist.gov/Projects/ssdf
 - https://www.nist.gov/cyberframework
+
+## Defensive documentary closure (NOT_RUN)
+
+Review attribution, license, historical purpose and permission boundaries through static inspection only. Identify any unnecessary sensitive examples or misleading claims of authorization; preserve or narrow documentation rather than expand functionality. Any demonstration for educational discussion should use non-transmitting synthetic material with no target, network credentials or operational instructions. Record provenance and limits, not attack effectiveness. No flashing, credential collection, impersonation, traffic generation, evasion or offensive qualification. [NIST SSDF](https://csrc.nist.gov/Projects/ssdf).
